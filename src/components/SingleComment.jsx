@@ -5,8 +5,8 @@ const SingleComment = ({ comment, onDelete }) => (
 
   <ListGroup.Item as="li" className="nf-comment d-flex align-items-center gap-3">
 
-    <span className="nf-comment-rate d-flex align-items-center gap-1">
-      <BsStarFill />
+    <span className="nf-comment-rate ms-3 d-flex align-items-center gap-1">
+      <BsStarFill/>
       {comment.rate}
     </span>
 

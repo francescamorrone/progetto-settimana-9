@@ -77,7 +77,7 @@ class AddComment extends Component {
         />
 
         <Button type="submit" className="nf-btn" disabled={isSending}>
-          {isSending ? 'Invio…' : 'Submit'}
+          {isSending ? 'Inviando…' : 'Invia'}
         </Button>
         
         {esito === 'ok' && <Alert variant="success" className="mt-3">Commento inviato!</Alert>}
