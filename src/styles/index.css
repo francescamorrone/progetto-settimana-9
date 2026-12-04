@@ -1,0 +1,227 @@
+:root {
+  --nf-red: #e50914;
+  --nf-bg: #141414;
+  --nf-surface: #222;
+  --nf-text: #fff;
+  --nf-muted: #8c8c8c;
+  --nf-nav-link: #e5e5e5;
+  --nf-poster-ratio: 2 / 3;
+  --nf-gap: 0.75rem;
+  --nf-scale: 1.08;
+  --nf-transition: 0.25s ease;
+  --nf-modal-bg: #181818;
+  --nf-modal-radius: 0.5rem;
+  --nf-modal-hero-height: 18rem;
+  --nf-line: #404040;
+  --nf-star: #f5c518;
+  --nf-star-off: #404040;
+}
+
+body {
+  background-color: var(--nf-bg);
+  color: var(--nf-text);
+}
+
+/* navbar */
+/* Logo*/
+.nf-logo-img {
+  width: 100px;
+  height: auto;
+  margin-right: 1rem;
+}
+
+.nf-nav .nav-link {
+  color: var(--nf-nav-link);
+  font-size: 0.8rem;
+  padding-inline: 0.6rem;
+}
+.nf-nav .nav-link.active {
+  color: var(--nf-text);
+  font-weight: 700;
+}
+.nf-search {
+  max-width: 14rem;
+  background-color: var(--nf-surface);
+  color: var(--nf-text);
+  border-color: var(--nf-muted);
+}
+.nf-search:focus {
+  background-color: var(--nf-surface);
+  color: var(--nf-text);
+  border-color: var(--nf-text);
+  box-shadow: none;
+}
+.nf-icon {
+  color: var(--nf-text);
+  font-size: 1rem;
+}
+
+/* Barra "TV Shows" */
+.nf-genres {
+  width: auto;
+  background-color: var(--nf-surface);
+  color: var(--nf-text);
+  border-color: var(--nf-muted);
+  font-size: 0.8rem;
+}
+
+/* gallerie */
+.nf-gallery-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.movie-poster {
+  width: 100%;
+  aspect-ratio: var(--nf-poster-ratio);
+  object-fit: cover;
+  cursor: pointer;
+  transition: transform var(--nf-transition);
+}
+.movie-poster:hover {
+  transform: scale(var(--nf-scale));
+  position: relative;
+  z-index: 2;
+}
+.nf-row {
+  --bs-gutter-x: var(--nf-gap);
+  --bs-gutter-y: var(--nf-gap);
+  padding-block: 0.75rem;
+}
+
+/* modale */
+.nf-modal {
+  background-color: var(--nf-modal-bg);
+  color: var(--nf-text);
+  border: 0;
+  border-radius: var(--nf-modal-radius);
+  overflow: hidden;
+}
+.nf-modal-hero {
+  position: relative;
+  height: var(--nf-modal-hero-height);
+}
+.nf-modal-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+.nf-modal-hero-fade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, var(--nf-modal-bg) 0%, transparent 70%);
+}
+.nf-modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  padding: 0.6rem;
+  border-radius: 50%;
+  background-color: var(--nf-modal-bg);
+  opacity: 1;
+}
+.nf-modal-hero-text {
+  position: absolute;
+  left: 2rem;
+  right: 2rem;
+  bottom: 1rem;
+}
+.nf-modal-title {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 0.25rem;
+}
+.nf-modal-meta {
+  color: var(--nf-muted);
+  margin-bottom: 0;
+}
+.nf-modal-body {
+  padding: 1.5rem 2rem 2rem;
+}
+.nf-modal-section {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.nf-comment {
+  background-color: transparent;
+  color: var(--nf-text);
+  border-color: var(--nf-line);
+  padding-inline: 0;
+}
+.nf-comment-rate {
+  color: var(--nf-star);
+  min-width: 2.5rem;
+}
+.nf-comment-delete {
+  color: var(--nf-muted);
+}
+.nf-comment-delete:hover {
+  color: var(--nf-red);
+}
+.nf-stars {
+  display: flex;
+  gap: 0.25rem;
+}
+.nf-star {
+  background: none;
+  border: 0;
+  padding: 0.1rem;
+  font-size: 1.5rem;
+  color: var(--nf-star-off);
+  transition: color var(--nf-transition), transform var(--nf-transition);
+}
+.nf-star.active {
+  color: var(--nf-star);
+}
+.nf-star:hover {
+  transform: scale(1.15);
+}
+.nf-input {
+  background-color: var(--nf-surface);
+  color: var(--nf-text);
+  border-color: var(--nf-line);
+}
+.nf-input:focus {
+  background-color: var(--nf-surface);
+  color: var(--nf-text);
+  border-color: var(--nf-text);
+  box-shadow: none;
+}
+.nf-btn {
+  --bs-btn-bg: var(--nf-red);
+  --bs-btn-border-color: var(--nf-red);
+  --bs-btn-color: var(--nf-text);
+  --bs-btn-hover-bg: var(--nf-red);
+  --bs-btn-hover-border-color: var(--nf-red);
+  --bs-btn-hover-color: var(--nf-text);
+  --bs-btn-active-bg: var(--nf-red);
+  --bs-btn-active-border-color: var(--nf-red);
+  --bs-btn-disabled-bg: var(--nf-red);
+  --bs-btn-disabled-border-color: var(--nf-red);
+  font-weight: 600;
+  padding-inline: 1.5rem;
+}
+.nf-btn:hover {
+  opacity: 0.85;
+}
+
+/* footer*/
+.nf-footer {
+  color: var(--nf-muted);
+  font-size: 0.8rem;
+}
+.nf-footer-icon {
+  color: var(--nf-text);
+  font-size: 1.3rem;
+}
+.nf-service-code {
+  color: var(--nf-muted);
+  border-color: var(--nf-muted);
+  border-radius: 0;
+  font-size: 0.8rem;
+}
+.nf-service-code:hover {
+  color: var(--nf-text);
+  border-color: var(--nf-text);
+}
